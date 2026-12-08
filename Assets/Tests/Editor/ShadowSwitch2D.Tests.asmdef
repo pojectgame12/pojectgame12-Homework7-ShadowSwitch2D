@@ -1,0 +1,6 @@
+{
+  "name": "ShadowSwitch2D.Tests",
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

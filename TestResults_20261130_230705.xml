@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Passed" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.0095036">
+  <test-suite type="TestSuite" id="1020" name="Shadow Switch - The Last Beacon" fullname="Shadow Switch - The Last Beacon" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.009504" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1017" name="ShadowSwitch2D.Tests.dll" fullname="C:/Users/ahmad/OneDrive/سطح المكتب/HomeWork6/backup/Library/ScriptAssemblies/ShadowSwitch2D.Tests.dll" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.008324" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14096" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ShadowSwitch2DTests" fullname="ShadowSwitch2DTests" classname="ShadowSwitch2DTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.008132" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1007" name="BridgeRequiresLightEnergyAndAlignment" fullname="ShadowSwitch2DTests.BridgeRequiresLightEnergyAndAlignment" classname="ShadowSwitch2DTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.001802" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1002" name="BridgeRequiresLightEnergyAndAlignment(0.0f,60.0f,True,True)" fullname="ShadowSwitch2DTests.BridgeRequiresLightEnergyAndAlignment(0.0f,60.0f,True,True)" methodname="BridgeRequiresLightEnergyAndAlignment" classname="ShadowSwitch2DTests" runstate="Runnable" seed="875907342" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000464" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1003" name="BridgeRequiresLightEnergyAndAlignment(9.0f,60.0f,True,True)" fullname="ShadowSwitch2DTests.BridgeRequiresLightEnergyAndAlignment(9.0f,60.0f,True,True)" methodname="BridgeRequiresLightEnergyAndAlignment" classname="ShadowSwitch2DTests" runstate="Runnable" seed="894093849" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000186" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1004" name="BridgeRequiresLightEnergyAndAlignment(11.0f,60.0f,True,False)" fullname="ShadowSwitch2DTests.BridgeRequiresLightEnergyAndAlignment(11.0f,60.0f,True,False)" methodname="BridgeRequiresLightEnergyAndAlignment" classname="ShadowSwitch2DTests" runstate="Runnable" seed="1947484879" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000141" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1005" name="BridgeRequiresLightEnergyAndAlignment(0.0f,0.0f,True,False)" fullname="ShadowSwitch2DTests.BridgeRequiresLightEnergyAndAlignment(0.0f,0.0f,True,False)" methodname="BridgeRequiresLightEnergyAndAlignment" classname="ShadowSwitch2DTests" runstate="Runnable" seed="191694553" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000143" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1006" name="BridgeRequiresLightEnergyAndAlignment(0.0f,60.0f,False,False)" fullname="ShadowSwitch2DTests.BridgeRequiresLightEnergyAndAlignment(0.0f,60.0f,False,False)" methodname="BridgeRequiresLightEnergyAndAlignment" classname="ShadowSwitch2DTests" runstate="Runnable" seed="1711816492" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000136" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1010" name="BridgeStateControlsCollider" fullname="ShadowSwitch2DTests.BridgeStateControlsCollider" methodname="BridgeStateControlsCollider" classname="ShadowSwitch2DTests" runstate="Runnable" seed="417953485" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000170" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1014" name="CampaignSceneIndexIsClamped" fullname="ShadowSwitch2DTests.CampaignSceneIndexIsClamped" classname="ShadowSwitch2DTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.004214" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1011" name="CampaignSceneIndexIsClamped(-1,&quot;ShadowStage1&quot;)" fullname="ShadowSwitch2DTests.CampaignSceneIndexIsClamped(-1,&quot;ShadowStage1&quot;)" methodname="CampaignSceneIndexIsClamped" classname="ShadowSwitch2DTests" runstate="Runnable" seed="1153378528" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000141" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1012" name="CampaignSceneIndexIsClamped(2,&quot;ShadowStage2&quot;)" fullname="ShadowSwitch2DTests.CampaignSceneIndexIsClamped(2,&quot;ShadowStage2&quot;)" methodname="CampaignSceneIndexIsClamped" classname="ShadowSwitch2DTests" runstate="Runnable" seed="532629222" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000050" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1013" name="CampaignSceneIndexIsClamped(99,&quot;ShadowStage3&quot;)" fullname="ShadowSwitch2DTests.CampaignSceneIndexIsClamped(99,&quot;ShadowStage3&quot;)" methodname="CampaignSceneIndexIsClamped" classname="ShadowSwitch2DTests" runstate="Runnable" seed="476430090" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000048" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1008" name="MissingObeliskPreventsBridge" fullname="ShadowSwitch2DTests.MissingObeliskPreventsBridge" methodname="MissingObeliskPreventsBridge" classname="ShadowSwitch2DTests" runstate="Runnable" seed="1895526930" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000189" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1009" name="RechargeIsCappedAndIgnoresNegativeReward" fullname="ShadowSwitch2DTests.RechargeIsCappedAndIgnoresNegativeReward" methodname="RechargeIsCappedAndIgnoresNegativeReward" classname="ShadowSwitch2DTests" runstate="Runnable" seed="230948296" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000150" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1015" name="SessionUsesConfiguredRulesAndRejectsEarlyGoal" fullname="ShadowSwitch2DTests.SessionUsesConfiguredRulesAndRejectsEarlyGoal" methodname="SessionUsesConfiguredRulesAndRejectsEarlyGoal" classname="ShadowSwitch2DTests" runstate="Runnable" seed="1204671720" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000262" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1016" name="TutorialAdvancesWithMovementJumpAndAlignedLamp" fullname="ShadowSwitch2DTests.TutorialAdvancesWithMovementJumpAndAlignedLamp" methodname="TutorialAdvancesWithMovementJumpAndAlignedLamp" classname="ShadowSwitch2DTests" runstate="Runnable" seed="1897434026" result="Passed" start-time="2026-11-30 21:07:01Z" end-time="2026-11-30 21:07:01Z" duration="0.000310" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

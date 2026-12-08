@@ -1,0 +1,19 @@
+scene,bot,parameter,candidate,status,seconds,starting_energy,drain,time_limit,tolerance,reward,min_energy,final_energy,crystals,required,goal_events,death_events,bridge_activations,jump_requests
+ShadowTutorial,Simple,Baseline,0,Won,7.14,100,1,180,10,25,96.92,96.92,1,1,1,0,1,15
+ShadowTutorial,Advanced,Baseline,0,Won,7.34,100,1,180,10,25,97.09,97.09,1,1,1,0,1,1
+ShadowStage1,Simple,Baseline,0,Won,3.21,80,8,120,10,25,58.78,74.27,1,1,1,0,1,4
+ShadowStage1,Advanced,Baseline,0,Won,3.75,80,8,120,10,25,80,95.67,2,1,1,0,1,1
+ShadowStage2,Simple,Baseline,0,Budget exceeded,25,60,12,90,10,25,0,0,1,2,0,0,1,4
+ShadowStage2,Advanced,Baseline,0,Won,3.93,60,12,90,10,25,57.55,77.98,2,2,1,0,1,2
+ShadowStage3,Simple,Baseline,0,Lost,1.71,45,16,75,10,25,17.56,17.56,0,2,0,1,1,2
+ShadowStage3,Advanced,Baseline,0,Won,6.65,45,16,75,10,25,23.66,43.53,2,2,1,0,1,4
+ShadowStage1,Advanced,Starting energy,60,Won,3.75,60,8,120,10,25,60,88.29,2,1,1,0,1,1
+ShadowStage1,Advanced,Starting energy,80,Won,3.75,80,8,120,10,25,80,95.67,2,1,1,0,1,1
+ShadowStage1,Advanced,Drain,8,Won,3.75,80,8,120,10,25,80,95.66,2,1,1,0,1,1
+ShadowStage1,Advanced,Drain,12,Won,3.81,80,12,120,10,25,80,93.26,2,1,1,0,1,1
+ShadowStage2,Advanced,Time limit,20,Won,3.99,60,12,20,10,25,56.87,77.29,2,2,1,0,1,2
+ShadowStage2,Advanced,Time limit,40,Won,3.93,60,12,40,10,25,57.56,78,2,2,1,0,1,2
+ShadowStage1,Advanced,Angle tolerance,5,Won,3.81,80,8,120,5,25,80,95.5,2,1,1,0,1,1
+ShadowStage1,Advanced,Angle tolerance,10,Won,3.75,80,8,120,10,25,80,95.67,2,1,1,0,1,1
+ShadowStage2,Advanced,Crystal reward,10,Won,3.97,60,12,90,10,10,42.09,47.52,2,2,1,0,1,2
+ShadowStage2,Advanced,Crystal reward,25,Won,3.83,60,12,90,10,25,59.26,79.17,2,2,1,0,1,2

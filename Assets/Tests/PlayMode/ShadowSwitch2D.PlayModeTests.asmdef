@@ -1,0 +1,5 @@
+{
+  "name": "ShadowSwitch2D.PlayModeTests",
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
